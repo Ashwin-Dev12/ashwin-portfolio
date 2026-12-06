@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashwin — Developer Portfolio</title>
+  <meta name="description" content="Personal developer portfolio of Ashwin, a BCA student from India learning software development, problem solving, and AI-assisted engineering.">
+
+  <!-- Typography: Plus Jakarta Sans for clean UI/editorial text, JetBrains Mono for technical labels -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Connect the external CSS stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Skip link allows keyboard users to jump straight to the main content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header & Primary Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Brand / Identity -->
+      <a href="#top" class="brand" aria-label="Ashwin — Back to top">
+        <span class="brand-mark" aria-hidden="true">//</span>
+        <span class="brand-name">Ashwin</span>
+        <span class="brand-tag">BCA · IN</span>
+      </a>
+
+      <!-- Mobile Menu Toggle Button (hidden on desktop, visible on small screens) -->
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <!-- Primary Navigation Links -->
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Project Lab</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main id="main-content" class="container">
+    <!-- ================================================================
+         STEP 2: PERSONAL HERO SECTION
+         ================================================================ -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <!-- Left Column: Identity, Headline, Intro & CTAs -->
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            Ashwin · BCA Student · India
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">
+            Learning to Build. Building to Learn.
+          </h1>
+
+          <div class="hero-intro">
+            <p>
+              I'm Ashwin, a BCA student and aspiring software developer from
+              India, currently building my foundation in web development and
+              programming.
+            </p>
+            <p>
+              I'm exploring AI-assisted development and automation while
+              learning to understand, debug, and improve code through hands-on
+              practice.
+            </p>
+            <p>
+              I'm looking for internship and entry-level opportunities where I
+              can contribute, learn, and grow.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#journey" class="btn btn-primary">Explore My Journey</a>
+            <a href="#projects" class="btn btn-secondary">View Project Lab</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Three Static Philosophy Cards -->
+        <aside class="hero-philosophy" aria-label="Core development philosophy">
+          <article class="philosophy-card">
+            <span class="philosophy-index">01 / LEARN</span>
+            <h2 class="philosophy-title">Learn</h2>
+            <p class="philosophy-text">
+              Understand core programming and web fundamentals instead of just
+              copying syntax.
+            </p>
+          </article>
+
+          <article class="philosophy-card philosophy-card-violet">
+            <span class="philosophy-index">02 / BUILD</span>
+            <h2 class="philosophy-title">Build</h2>
+            <p class="philosophy-text">
+              Practice by creating real, working web pages and small programs
+              step by step.
+            </p>
+          </article>
+
+          <article class="philosophy-card">
+            <span class="philosophy-index">03 / IMPROVE</span>
+            <h2 class="philosophy-title">Improve</h2>
+            <p class="philosophy-text">
+              Debug, refine, and use AI tools thoughtfully to write cleaner and
+              more reliable code.
+            </p>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STEP 3: ABOUT ME SECTION
+         Edit your bio or summary cards below anytime.
+         ================================================================ -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="section-header">
+        <span class="section-index">01 / ABOUT</span>
+        <h2 id="about-heading" class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left Column: Honest Narrative (~115 words) -->
+        <div class="about-narrative">
+          <p>
+            I am Ashwin, a BCA student from India who is building a practical
+            foundation in software development. Right now, I have basic
+            knowledge of HTML, CSS, JavaScript, C++, and Java, and I am
+            focusing on web development, data structures and algorithms,
+            problem-solving, and learning Git and GitHub from the ground up.
+          </p>
+          <p>
+            Alongside my studies, I spent around two months informally exploring
+            AI automation and running AI tools on my local laptop. That
+            experience showed me that generating code is only the first step—the
+            real skill is reading, debugging, and improving it yourself. My goal
+            is to grow into an independent problem solver ready for
+            internships, entry-level roles, and eventually freelance work.
+          </p>
+        </div>
+
+        <!-- Right Column: Quick Reference Cards -->
+        <div class="about-cards">
+          <div class="info-card">
+            <span class="info-label">Education &amp; Location</span>
+            <p class="info-value">BCA Student · India</p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-label">Current Focus</span>
+            <p class="info-value">
+              Web Fundamentals, C++ &amp; DSA, Git/GitHub, and Code Comprehension
+            </p>
+          </div>
+
+          <div class="info-card">
+            <span class="info-label">Career Goals</span>
+            <p class="info-value">
+              Internships, Entry-Level Development Roles &amp; Future Freelancing
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STEP 3: TECHNICAL SKILLS SECTION
+         Add, remove, or update skill items and badges honestly below.
+         ================================================================ -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <span class="section-index">02 / SKILLS</span>
+        <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">
+          An honest snapshot of what I currently know, what I have explored, and
+          what I am actively learning next.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Category 1: Web Development -->
+        <article class="skill-category">
+          <h3 class="skill-category-title">Web Development</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">HTML</span>
+                <span class="skill-badge badge-basic">Basic</span>
+              </div>
+              <p class="skill-note">
+                Semantic page structure, links, and accessible markup.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">CSS</span>
+                <span class="skill-badge badge-basic">Basic</span>
+              </div>
+              <p class="skill-note">
+                CSS variables, Flexbox, Grid, and responsive layouts.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-badge badge-basic">Basic</span>
+              </div>
+              <p class="skill-note">
+                Core syntax, DOM selection, and simple event listeners.
+              </p>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Category 2: Programming Fundamentals -->
+        <article class="skill-category">
+          <h3 class="skill-category-title">Programming Fundamentals</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">C++</span>
+                <span class="skill-badge badge-basic">Basic</span>
+              </div>
+              <p class="skill-note">
+                Core syntax, control flow, functions, and logic practice.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Java</span>
+                <span class="skill-badge badge-basic">Basic</span>
+              </div>
+              <p class="skill-note">
+                Introductory programming and object-oriented basics.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Data Structures &amp; Algorithms</span>
+                <span class="skill-badge badge-beginner">Beginner</span>
+              </div>
+              <p class="skill-note">
+                Building step-by-step problem-solving foundations.
+              </p>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Category 3: Tools & Workflow -->
+        <article class="skill-category">
+          <h3 class="skill-category-title">Tools &amp; Workflow</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">AI-Assisted Development</span>
+                <span class="skill-badge badge-basic">Basic Exposure</span>
+              </div>
+              <p class="skill-note">
+                Reading, debugging, and refining AI-generated code.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">AI Automation</span>
+                <span class="skill-badge badge-basic">Basic Exposure</span>
+              </div>
+              <p class="skill-note">
+                ~2 months of informal experimentation with local AI tools.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Git</span>
+                <span class="skill-badge badge-learning">Currently Learning</span>
+              </div>
+              <p class="skill-note">
+                Not yet practiced; learning version control fundamentals.
+              </p>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">GitHub</span>
+                <span class="skill-badge badge-learning">Currently Learning</span>
+              </div>
+              <p class="skill-note">
+                Not yet practiced; learning repositories and workflows.
+              </p>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STEP 4: PROJECT LAB SECTION
+         Currently showing an honest empty state. When you finish your
+         first real project, uncomment the template below and replace
+         the placeholder text with your project details.
+         ================================================================ -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <span class="section-index">03 / PROJECT LAB</span>
+        <h2 id="projects-heading" class="section-title">Project Lab</h2>
+        <p class="section-subtitle">
+          Projects &amp; Experiments — I am learning by building real software
+          and documenting how every piece works, from planning to debugging.
+        </p>
+      </div>
+
+      <!-- Honest Empty State (remove or hide this block once you add a real project) -->
+      <div class="project-empty-state">
+        <span class="project-status-badge">Coming Soon</span>
+        <h3 class="project-empty-title">
+          Something is being built. My next project will appear here.
+        </h3>
+        <p class="project-empty-text">
+          Each completed project will include the source code, a live demo when
+          applicable, and a short video walkthrough covering how I planned it,
+          what I built myself, how I used AI tools, and what I learned while
+          debugging.
+        </p>
+      </div>
+
+      <!--
+        FUTURE PROJECT SHOWCASE TEMPLATE
+        How to use:
+        1. Copy the <div class="projects-grid"> ... </div> block below.
+        2. Paste it outside this comment (right above or replacing .project-empty-state).
+        3. Replace every [Placeholder] with your real project details.
+        4. Remove the Video Walkthrough link if that project does not have a video yet.
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">[Project Name]</h3>
+            <p class="project-summary">
+              [Short description and the specific problem this project solves.]
+            </p>
+          </div>
+
+          <ul class="project-tech-list" aria-label="Technologies used">
+            <li class="project-tech-tag">[HTML5]</li>
+            <li class="project-tech-tag">[CSS3]</li>
+            <li class="project-tech-tag">[JavaScript]</li>
+          </ul>
+
+          <details class="project-details">
+            <summary class="project-details-summary">
+              Development Breakdown &amp; Case Study
+            </summary>
+            <div class="project-details-body">
+              <dl class="project-breakdown-list">
+                <div class="breakdown-item">
+                  <dt>Key Features</dt>
+                  <dd>[List 2 to 3 core features that actually work.]</dd>
+                </div>
+                <div class="breakdown-item">
+                  <dt>My Contributions</dt>
+                  <dd>[What parts you planned, wrote, and structured yourself.]</dd>
+                </div>
+                <div class="breakdown-item">
+                  <dt>AI Assistance Used</dt>
+                  <dd>[How you used AI tools and how you verified or modified the output.]</dd>
+                </div>
+                <div class="breakdown-item">
+                  <dt>Challenges &amp; Solutions</dt>
+                  <dd>[A real bug or layout issue you hit and how you debugged it.]</dd>
+                </div>
+                <div class="breakdown-item">
+                  <dt>What I Learned</dt>
+                  <dd>[Key concept or skill you understood better after finishing.]</dd>
+                </div>
+                <div class="breakdown-item">
+                  <dt>Case Study Notes</dt>
+                  <dd>[Brief notes on idea origin, design choices, and testing.]</dd>
+                </div>
+              </dl>
+            </div>
+          </details>
+
+          <div class="project-links">
+            <a
+              href="[https://github.com/your-username/your-repo]"
+              class="btn btn-secondary btn-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Source
+            </a>
+            <a
+              href="[https://your-live-demo-url.com]"
+              class="btn btn-primary btn-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Demo
+            </a>
+            <a
+              href="[https://your-video-walkthrough-url.com]"
+              class="btn btn-secondary btn-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Video Walkthrough
+            </a>
+          </div>
+        </article>
+      </div>
+      -->
+    </section>
+
+    <!-- ================================================================
+         STEP 5: LEARNING JOURNEY SECTION
+         Update the status badges (e.g., "Building Foundations", "Learning Next")
+         or bullet points below as your learning progresses.
+         ================================================================ -->
+    <section id="journey" class="section journey" aria-labelledby="journey-heading">
+      <div class="section-header">
+        <span class="section-index">04 / LEARNING JOURNEY</span>
+        <h2 id="journey-heading" class="section-title">Learning Journey</h2>
+        <p class="section-subtitle">
+          Learning, building, and improving step by step.
+        </p>
+      </div>
+
+      <div class="journey-grid">
+        <!-- Area 1: Web Development Fundamentals -->
+        <article class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-step">01</span>
+            <span class="journey-status status-active">Building Foundations</span>
+          </div>
+          <h3 class="journey-title">Web Development Fundamentals</h3>
+          <ul class="journey-list">
+            <li>HTML, CSS, and JavaScript</li>
+            <li>Responsive layouts</li>
+            <li>Building small practical websites</li>
+          </ul>
+        </article>
+
+        <!-- Area 2: Programming & Problem Solving -->
+        <article class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-step">02</span>
+            <span class="journey-status status-active">Building Foundations</span>
+          </div>
+          <h3 class="journey-title">Programming &amp; Problem Solving</h3>
+          <ul class="journey-list">
+            <li>C++ fundamentals</li>
+            <li>Data Structures and Algorithms</li>
+            <li>Logical thinking and debugging</li>
+          </ul>
+        </article>
+
+        <!-- Area 3: Git & GitHub -->
+        <article class="journey-card journey-card-next">
+          <div class="journey-card-top">
+            <span class="journey-step">03</span>
+            <span class="journey-status status-next">Learning Next</span>
+          </div>
+          <h3 class="journey-title">Git &amp; GitHub</h3>
+          <ul class="journey-list">
+            <li>Currently learning the fundamentals</li>
+            <li>Not yet practiced enough to claim proficiency</li>
+            <li>Future goal: version control, repositories, commits, and collaboration</li>
+          </ul>
+        </article>
+
+        <!-- Area 4: AI-Assisted Development -->
+        <article class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-step">04</span>
+            <span class="journey-status status-active">Building Foundations</span>
+          </div>
+          <h3 class="journey-title">AI-Assisted Development</h3>
+          <ul class="journey-list">
+            <li>Understanding AI-generated code</li>
+            <li>Reviewing and modifying code</li>
+            <li>Testing, debugging, and improving implementations</li>
+            <li>Learning how to use AI tools responsibly</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STEP 5: PRACTICAL EXPERIENCE SECTION
+         Keep this section honest and accurate. Add future internships or
+         freelance work as new <article class="experience-card"> blocks.
+         ================================================================ -->
+    <section id="experience" class="section experience" aria-labelledby="experience-heading">
+      <div class="section-header">
+        <span class="section-index">05 / EXPERIENCE</span>
+        <h2 id="experience-heading" class="section-title">Practical Experience</h2>
+      </div>
+
+      <article class="experience-card">
+        <div class="experience-header">
+          <h3 class="experience-title">
+            AI Tools &amp; Automation — Practical Exploration
+          </h3>
+          <div class="experience-meta">
+            <span class="experience-meta-item">Duration: Approximately 2 months</span>
+            <span class="experience-meta-item">Type: Informal practical experience</span>
+          </div>
+        </div>
+
+        <p class="experience-description">
+          Spent approximately two months gaining informal, hands-on exposure to
+          AI tools and local AI workflows while learning about AI-assisted
+          development and automation. During this period, I explored running and
+          using AI systems on a local laptop alongside someone exploring an
+          early-stage AI automation idea.
+        </p>
+
+        <p class="experience-focus">
+          <span class="experience-focus-label">Focus:</span>
+          AI tools, local AI workflows, and automation exploration
+        </p>
+      </article>
+    </section>
+
+    <!-- ================================================================
+         STEP 6: RESUME SECTION
+         Once you create your PDF resume, place it in an "assets/" folder
+         (for example: assets/Ashwin_Resume.pdf) and uncomment the links below.
+         ================================================================ -->
+    <section id="resume" class="section resume" aria-labelledby="resume-heading">
+      <div class="section-header">
+        <span class="section-index">06 / RESUME</span>
+        <h2 id="resume-heading" class="section-title">Resume</h2>
+      </div>
+
+      <div class="resume-card">
+        <span class="project-status-badge">Coming Soon</span>
+        <h3 class="resume-title">Resume — Coming Soon</h3>
+        <p class="resume-text">
+          My resume is currently being prepared and will summarize my BCA
+          education, foundational technical skills, practical AI automation
+          exposure, and upcoming projects.
+        </p>
+
+        <!--
+          FUTURE RESUME LINKS
+          How to enable:
+          1. Create a folder named "assets" in your project folder.
+          2. Save your PDF as "assets/Ashwin_Resume.pdf".
+          3. Remove the "Resume — Coming Soon" badge/heading or update the text.
+          4. Copy the <div class="resume-actions"> block below outside this comment.
+
+        <div class="resume-actions">
+          <a
+            href="assets/Ashwin_Resume.pdf"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Resume (PDF)
+          </a>
+          <a
+            href="assets/Ashwin_Resume.pdf"
+            class="btn btn-secondary btn-sm"
+            download
+          >
+            Download PDF
+          </a>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STEP 6: CONTACT SECTION
+         Replace "Contact details coming soon" with the commented <a> links
+         once your real Email, GitHub, and LinkedIn profiles are ready.
+         ================================================================ -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="section-header">
+        <span class="section-index">07 / CONTACT</span>
+        <h2 id="contact-heading" class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">
+          I'm open to internship opportunities, entry-level roles, and
+          conversations about software development, AI-assisted workflows, and
+          practical learning.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Option 1: Email -->
+        <article class="contact-card">
+          <span class="contact-label">Email</span>
+          <h3 class="contact-title">Direct Message</h3>
+          <a
+            href="mailto:ashwin9320154802@gmail.com"
+            class="contact-link"
+            aria-label="Send an email to ashwin9320154802@gmail.com"
+          >
+            ashwin9320154802@gmail.com
+          </a>
+        </article>
+
+        <!-- Contact Option 2: GitHub -->
+        <article class="contact-card">
+          <span class="contact-label">GitHub</span>
+          <h3 class="contact-title">Code &amp; Repositories</h3>
+          <a
+            href="https://github.com/Ashwin-Dev12"
+            class="contact-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ashwin's GitHub profile (opens in a new tab)"
+          >
+            github.com/Ashwin-Dev12
+          </a>
+        </article>
+
+        <!-- Contact Option 3: LinkedIn -->
+        <article class="contact-card">
+          <span class="contact-label">LinkedIn</span>
+          <h3 class="contact-title">Professional Profile</h3>
+          <a
+            href="https://www.linkedin.com/in/ashwin-prajapati-a700a7264/"
+            class="contact-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ashwin's LinkedIn profile (opens in a new tab)"
+          >
+            linkedin.com/in/ashwin-prajapati-a700a7264
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       STEP 6: SITE FOOTER
+       Update the copyright year below whenever needed.
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-identity">
+          <strong>Ashwin</strong> · Aspiring Software Developer
+        </p>
+        <p class="footer-tagline">Learning. Building. Improving.</p>
+        <p class="footer-copy">
+          &copy; 2026 Ashwin. Built with HTML5, CSS3 &amp; Vanilla JavaScript.
+        </p>
+      </div>
+
+      <a href="#top" class="footer-back-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Connect the external JavaScript file (defer waits until HTML is parsed) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
